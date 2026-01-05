@@ -1,0 +1,145 @@
+🔐 EliteBids AI – Privacy Policy
+
+Privacy Policy for EliteBids AI
+
+Effective Date: 5th Jan 2026
+
+EliteBids AI is a browser extension developed by GodGlitch. This Privacy Policy explains how EliteBids AI handles user data and ensures transparency regarding data access, usage, and protection.
+
+By installing and using EliteBids AI, you agree to the practices described in this Privacy Policy.
+
+1. Purpose of the Extension
+
+EliteBids AI is designed for a single purpose:
+to help freelancers evaluate freelance project listings before bidding by analyzing visible project information and providing signals related to project quality, legitimacy, and bidding suitability.
+
+The extension does not guarantee job success and does not submit bids on behalf of users.
+
+2. Data We Collect
+
+EliteBids AI is built with privacy in mind and collects only the minimum data required to function.
+
+a. Website Content (Contextual Access Only)
+
+The extension temporarily accesses visible project-related content on supported freelance marketplace pages, such as:
+
+Project title
+
+Project description
+
+Publicly visible client information
+
+This data is used only to analyze the project and display guidance to the user.
+
+b. User Activity (Limited)
+
+The extension responds to basic user interactions, such as:
+
+Loading a supported project page
+
+Clicking the extension icon
+
+EliteBids AI does not track:
+
+Keystrokes
+
+Mouse movement
+
+Scroll behavior
+
+Background browsing activity
+
+c. Local Storage
+
+EliteBids AI may store:
+
+User preferences
+
+Extension settings
+
+Locally generated analysis results
+
+All stored data remains on the user’s device and is not synced or shared.
+
+3. Data We Do NOT Collect
+
+EliteBids AI does not collect, store, or process:
+
+Personally identifiable information (name, email, phone number)
+
+Financial or payment information
+
+Login credentials or passwords
+
+Personal communications
+
+Health or medical information
+
+Precise location data (GPS or IP-based tracking)
+
+4. How We Use Data
+
+Data accessed by EliteBids AI is used only to:
+
+Analyze freelance project listings
+
+Display project quality and safety signals
+
+Improve the extension’s accuracy and usability
+
+Data is not used for advertising, profiling, or resale.
+
+5. Data Sharing & Third Parties
+
+EliteBids AI:
+
+Does not sell user data
+
+Does not transfer data to third parties
+
+Does not use data for unrelated purposes
+
+Does not share data for credit, lending, or financial decisions
+
+Any data processed is used strictly to fulfill the extension’s single purpose.
+
+6. Remote Code & External Scripts
+
+EliteBids AI does not execute remote code.
+
+All JavaScript and logic required for the extension’s functionality is bundled within the extension package. The extension does not dynamically load or evaluate external scripts.
+
+7. Data Security
+
+Reasonable technical measures are implemented to ensure that:
+
+Data access is limited to necessary contexts
+
+No sensitive data is stored
+
+Local data remains under the user’s control
+
+8. User Control
+
+Users can:
+
+Disable or remove the extension at any time
+
+Clear browser storage to remove locally stored data
+
+Uninstalling the extension removes all locally stored extension data.
+
+9. Children’s Privacy
+
+EliteBids AI is not intended for users under the age of 13 and does not knowingly collect data from children.
+
+10. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time. Any changes will be reflected in the updated policy available at the published URL.
+
+11. Contact Information
+
+If you have questions or concerns about this Privacy Policy, you can contact:
+
+Developer: GodGlitch
+Email: Flick.Switchit@gmail.com
